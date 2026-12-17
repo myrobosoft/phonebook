@@ -1,0 +1,358 @@
+{
+  "companies": [
+    {
+      "id": "tmpxkdpabo",
+      "tree": [],
+      "name": "توانا",
+      "address": "",
+      "phone": "",
+      "web": "",
+      "desc": "",
+      "logo": "data:image/jpeg;base64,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",
+      "phones": []
+    },
+    {
+      "id": "c01",
+      "name": "آرمان تجارت",
+      "address": "تهران، میدان ونک",
+      "web": "arman.example",
+      "desc": "واردات و پخش لوازم صنعتی",
+      "phones": [
+        {
+          "label": "landline",
+          "value": "02188000000"
+        },
+        {
+          "label": "fax",
+          "value": "02188000001"
+        }
+      ],
+      "tree": [
+        {
+          "id": "d01",
+          "name": "فروش",
+          "ext": "200",
+          "positions": [
+            {
+              "id": "s010",
+              "title": "مدیر فروش",
+              "people": []
+            },
+            {
+              "id": "s011",
+              "title": "کارشناس فروش",
+              "people": [
+                "p02"
+              ]
+            }
+          ],
+          "children": [
+            {
+              "id": "d02",
+              "name": "فروش مناطق",
+              "ext": "210",
+              "positions": [],
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d03",
+          "name": "مالی",
+          "ext": "300",
+          "positions": [
+            {
+              "id": "s030",
+              "title": "مدیر مالی",
+              "people": [
+                "p03"
+              ]
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "پارس نرم‌افزار",
+      "address": "اصفهان، خیابان چهارباغ",
+      "web": "pars.example",
+      "desc": "تولید نرم‌افزار سازمانی",
+      "phones": [
+        {
+          "label": "landline",
+          "value": "03132000000"
+        },
+        {
+          "label": "instagram",
+          "value": "@pars.soft"
+        }
+      ],
+      "tree": [
+        {
+          "id": "d04",
+          "name": "فنی",
+          "ext": "100",
+          "positions": [
+            {
+              "id": "s040",
+              "title": "مدیر فنی",
+              "people": [
+                "p04"
+              ]
+            }
+          ],
+          "children": [
+            {
+              "id": "d05",
+              "name": "توسعه",
+              "ext": "110",
+              "positions": [
+                {
+                  "id": "s050",
+                  "title": "برنامه‌نویس ارشد",
+                  "people": []
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d06",
+          "name": "منابع انسانی",
+          "ext": "150",
+          "positions": [
+            {
+              "id": "s060",
+              "title": "مدیر منابع انسانی",
+              "people": []
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "آوا گستر",
+      "address": "تهران، خیابان ولیعصر",
+      "web": "avagostar.example",
+      "desc": "خدمات ارتباطی",
+      "phones": [
+        {
+          "label": "landline",
+          "value": "02133000000"
+        }
+      ],
+      "tree": [
+        {
+          "id": "d07",
+          "name": "مدیریت",
+          "ext": "",
+          "positions": [
+            {
+              "id": "s070",
+              "title": "مدیر عامل",
+              "people": [
+                "p07"
+              ]
+            }
+          ],
+          "children": [],
+          "kind": "مدیریت"
+        },
+        {
+          "id": "d08",
+          "name": "پشتیبانی",
+          "ext": "190",
+          "positions": [
+            {
+              "id": "s080",
+              "title": "سرپرست پشتیبانی",
+              "people": [
+                "p08"
+              ]
+            }
+          ],
+          "children": [
+            {
+              "id": "ek3kaonx1z",
+              "name": "دفتر",
+              "ext": "",
+              "positions": [
+                {
+                  "id": "c0uzv4n5ye",
+                  "title": "دفتردار",
+                  "people": [
+                    "wb8fwsu5j0"
+                  ]
+                }
+              ],
+              "children": [],
+              "kind": "سرپرستی"
+            }
+          ],
+          "kind": "معاونت"
+        }
+      ],
+      "cc": "IR"
+    }
+  ],
+  "history": [
+    {
+      "t": 1791659807724,
+      "who": "ب",
+      "what": "انتقال به: پشتیبانی"
+    },
+    {
+      "t": 1791659766729,
+      "who": "ب",
+      "what": "انتقال به: پشتیبانی"
+    },
+    {
+      "t": 1791659310813,
+      "who": "ب",
+      "what": "تغییر نام: دفتر"
+    },
+    {
+      "t": 1791659283640,
+      "who": "ب",
+      "what": "تغییر نام: مدیریت"
+    },
+    {
+      "t": 1791659265385,
+      "who": "ب",
+      "what": "تغییر نام: پشتیبانی"
+    },
+    {
+      "t": 1791648773435,
+      "who": "ب",
+      "what": "ویرایش: آوا گستر"
+    },
+    {
+      "t": 1791632511810,
+      "who": "ب",
+      "what": "انتساب مخاطب: دفتردار (1)"
+    },
+    {
+      "t": 1791632398118,
+      "who": "ب",
+      "what": "سمت: دفتر › دفتردار"
+    },
+    {
+      "t": 1791632386583,
+      "who": "ب",
+      "what": "زیربخش: آوا گستر › دفتر"
+    },
+    {
+      "t": 1791632371256,
+      "who": "ب",
+      "what": "حذف: دفتر"
+    },
+    {
+      "t": 1791632355701,
+      "who": "ب",
+      "what": "حذف: دفتردار"
+    },
+    {
+      "t": 1791632352183,
+      "who": "ب",
+      "what": "حذف: مدیرعامل"
+    },
+    {
+      "t": 1791632347482,
+      "who": "ب",
+      "what": "سمت: مدیریت › مدیرعامل"
+    },
+    {
+      "t": 1791632331589,
+      "who": "ب",
+      "what": "سمت: دفتر › دفتردار"
+    },
+    {
+      "t": 1791632322466,
+      "who": "ب",
+      "what": "تغییر نام: دفتر → دفتر"
+    },
+    {
+      "t": 1791632308642,
+      "who": "ب",
+      "what": "زیربخش: آوا گستر › دفتر"
+    },
+    {
+      "t": 1791632281626,
+      "who": "ب",
+      "what": "تغییر عنوان سمت: سرپرست پشتیبانی → سرپرست پشتیبانی"
+    },
+    {
+      "t": 1791632275227,
+      "who": "ب",
+      "what": "تغییر عنوان سمت: مدیر عامل → مدیر عامل"
+    },
+    {
+      "t": 1791632265921,
+      "who": "ب",
+      "what": "ویرایش: آوا گستر"
+    },
+    {
+      "t": 1791574363760,
+      "who": "ب",
+      "what": "import: +1 / +0"
+    },
+    {
+      "t": 1791573915743,
+      "who": "حاصلی",
+      "what": "import: +1 / +0"
+    },
+    {
+      "t": 1791573908193,
+      "who": "حاصلی",
+      "what": "import: +0 / +0"
+    },
+    {
+      "t": 1791573825279,
+      "who": "حاصلی",
+      "what": "import: +1 / +0"
+    },
+    {
+      "t": 1791573780586,
+      "who": "ب",
+      "what": "import: +1 / +0"
+    },
+    {
+      "t": 1790852581173,
+      "who": "حاصلی",
+      "what": "import: +8 / +3"
+    },
+    {
+      "t": 1790852530691,
+      "who": "حاصلی",
+      "what": "import"
+    },
+    {
+      "t": 1790850962436,
+      "who": "حاصلی",
+      "what": "افزودن: توانا"
+    }
+  ],
+  "cats": {},
+  "plug": {
+    "todo": {
+      "tasks": [
+        {
+          "id": "tmv2wkmi3",
+          "text": "fsd fsd fd",
+          "due": "2026-10-11",
+          "cid": "p02",
+          "done": true
+        }
+      ]
+    }
+  },
+  "plugOn": [
+    "reminders",
+    "todo"
+  ]
+}

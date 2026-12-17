@@ -1,0 +1,7 @@
+__pycache__/
+.backups/
+data/backup/
+data/auth.json
+data/*.tmp
+unpacked/
+*.pyc
