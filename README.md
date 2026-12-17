@@ -1,5 +1,8 @@
 # دفتر تلفن (Phonebook)
 
+> ساختهٔ **hhaseli** — [@myrobosoft](https://github.com/myrobosoft)
+
+
 برنامهٔ محلی مخاطبین و چارت سازمانی. فقط Python (بدون نصب پکیج) و یک صفحهٔ وب. فقط روی `127.0.0.1` اجرا می‌شود.
 
 ## اجرا
@@ -59,3 +62,12 @@
 
 ## بکاپ
 خودکار، حداکثر هر ۱ دقیقه، ۳۰ نسخه. بازگردانی: دکمهٔ «بازگردانی از بکاپ».
+
+## سازنده
+
+- **hhaseli** ([@myrobosoft](https://github.com/myrobosoft))
+- مخزن: [github.com/myrobosoft/phonebook](https://github.com/myrobosoft/phonebook)
+
+## مجوز
+
+این پروژه تحت مجوز [MIT](LICENSE) منتشر شده است.
