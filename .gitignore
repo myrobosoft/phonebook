@@ -5,10 +5,4 @@ data/auth.json
 data/*.tmp
 unpacked/
 *.pyc
-.backups/
 updates/
-data/backup/
-updates/
-data/backup/
-data/backup/
-data/backup/
