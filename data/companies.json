@@ -353,6 +353,8 @@
   },
   "plugOn": [
     "reminders",
-    "todo"
+    "todo",
+    "directory",
+    "today"
   ]
 }
