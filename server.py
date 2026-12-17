@@ -72,12 +72,14 @@ def save(n, d):
 
 # ---------- password ----------
 def load_auth():
+    if not os.path.exists(AUTH_FILE):
+        return None                                  # no password set
     try:
         with open(AUTH_FILE, encoding='utf-8') as f:
             a = json.load(f)
         return a if a.get('hash') and a.get('salt') else None
     except Exception:
-        return None
+        return {}                                    # file exists but unreadable/corrupt -> "password IS set"
 
 
 def _hash(pw, salt, iters):
@@ -177,7 +179,9 @@ class H(http.server.SimpleHTTPRequestHandler):
         except Exception:
             return None
     def _role(s):
-        if not load_auth(): return 'admin'
+        a = load_auth()
+        if a is None: return 'admin'               # no auth file -> open mode
+        if a == {}: return None                    # corrupt file -> deny all
         tok = s._token()
         with LOCK:
             e = SESS.get(tok) if tok else None
@@ -204,7 +208,7 @@ class H(http.server.SimpleHTTPRequestHandler):
         if s.command != 'HEAD': s.wfile.write(b)
     def _body(s):
         n = int(s.headers.get('Content-Length', 0) or 0)
-        if n > MAX_BODY: raise ValueError('too large')
+        if n < 0 or n > MAX_BODY: raise ValueError('bad size')
         return json.loads(s.rfile.read(n))
     def _name(s):
         n = s.path.split('?')[0][5:]
@@ -274,7 +278,10 @@ class H(http.server.SimpleHTTPRequestHandler):
         try: d = s._body()
         except Exception: return s.send_error(400)
         if not isinstance(d, SHAPE[n]): return s.send_error(400)   # a malformed PUT must never overwrite good data
-        save(n, d)
+        try:
+            save(n, d)
+        except PermissionError:
+            s._json({'error': 'save failed: file locked'}, 500); return
         s.send_response(204); s.end_headers()
 
     def do_POST(s):
