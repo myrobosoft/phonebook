@@ -193,7 +193,7 @@ class H(http.server.SimpleHTTPRequestHandler):
         p = urllib.parse.unquote(s.path.split('?', 1)[0].split('#', 1)[0])
         if '..' in p.split('/') or '\\' in p: return False
         if p in ('/', '/index.html', '/favicon.ico'): return True
-        if p.startswith(('/css/', '/js/', '/fonts/')) and not p.endswith('/'): return True
+        if p.startswith(('/css/', '/js/', '/fonts/', '/data/')) and not p.endswith('/'): return True
         if PLG_RE.fullmatch(p): return s._authed()      # plugin code is served only to logged-in users
         if p in DATA_OK: return s._authed()
         return False     # server.py, data/auth.json, data/backup/, updates/ ... are never served
